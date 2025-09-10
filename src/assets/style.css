@@ -1,0 +1,99 @@
+h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+form input {
+  width: 300px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.2s;
+}
+
+form input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+form button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+p.error {
+  text-align: center;
+  margin: 0;
+  color: red;
+  font-style: italic;
+}
+
+.listTodo {
+  width: 400px;
+  margin: 0 auto;
+}
+
+.todoItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8f9fa;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.todoItem label {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.todoItem button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 8px;
+  transition: transform 0.2s;
+}
+
+.todoItem button:hover {
+  transform: scale(1.2);
+}
+
+.todoItem button:nth-child(3) {
+  color: orange;
+}
+
+.todoItem button:nth-child(4) {
+  color: red;
+}
+
+.listTodo p {
+  text-align: center;
+  background: #f1f1f1;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
